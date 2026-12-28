@@ -1913,7 +1913,7 @@ z-index: -5;
   background-position: 0 0;
   background-size: auto 100%;
 /*adjust s value for speed*/
-  animation: animatedBackground2 150s linear infinite;
+  animation: animatedBackground2 180s linear infinite;
 }
 
 @keyframes animatedBackground2 {

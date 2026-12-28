@@ -20,7 +20,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Prompt" fetchpriority="high">
     <link type="text/css" rel="stylesheet" href="/css/lightgallery-bundle.css" />
     <link rel="stylesheet" href="/js/lite-yt-embed/lite-yt-embed.css" />
-    <link rel="stylesheet" href="https://cdring.neocities.org/cdring/onionring.css"  >
+    <link rel="stylesheet" href="https://cdring.neocities.org/cdring/onionring.css">
 
     <!--  Scripts  -->
 
@@ -36,7 +36,7 @@
         <a style="text-decoration:none" href="/" title="HOME"><button style="color: lightblue;box-shadow: 0 0 0 5px lightblue;">HOME</button></a>
         <a style="text-decoration:none" href="/about" title="ABOUT"><button>ABOUT</button></a>
         <a style="text-decoration:none" href="/gallery" title="GALLERY"><button>GALLERY</button></a>
-        <a style="text-decoration:none" href="/commissions" title="COMMISSIONS"><button>COMMISSIONS</button></a>
+        <a style="text-decoration:none" href="/blog/index" title="BLOG"><button>BLOG</button></a>
         <a style="text-decoration:none" href="/misc" title="MISC"><button>MISC</button></a>
     </div>
 </nav>
@@ -53,27 +53,61 @@
 
     <body>
 
-        
-<!--    no JS stylings + Warning    -->
-<noscript>
-        <style>
-        #lastupdated {display:none;}
-                    #randomImage {display:none;}
 
-        </style>
-<div class="boxed4" style="font-size:12px;">This site uses JavaScript. Some things will not work with it disabled.</div><br><br></noscript>
+        <!--    no JS stylings + Warning    -->
+        <noscript>
+            <style>
+                #lastupdated {
+                    display: none;
+                }
+
+                #randomImage {
+                    display: none;
+                }
+            </style>
+            <div class="boxed4" style="font-size:12px;">This site uses JavaScript. Some things will not work with it disabled.</div><br><br>
+        </noscript>
 
         <!--   `3 Columns  -->
         <div class="content-with-sidebars">
 
             <!-- === `MAIN COLUMN ===  -->
-            
+
             <div class="main-column" style="margin-left: auto;margin-right: auto; padding-right: 15px;">
 
-                <!--    `Splash Art    --><div id="splashart">
-                                    <div><img src="/images/spb-text.png" class="swivel splashart-text" style="position: relative;width: 50%" alt="Snacks' Paint Box" ></div>
+                <div><img src="/images/spb-text.png" class="swivel splashart-text" style="position: relative;width: 50%" alt="Snacks' Paint Box" ></div>
                 
-                    <img src="/images/spb-splash-placeholder.png" width="70%" style="border-radius: 15px; margin-bottom: 20px;" draggable="false" fetchpriority="high" alt="splash art" class="splashart-box">
+                        <div class="content-with-sidebars" style="margin:auto; width: 100%;">
+
+                <div class="main-column-splash" style="width: 66%; margin-right: auto; z-index: -500;">
+                    <img src="/images/frontpage/spb-splash-small.webp" width="100%" style="border-radius: 15px; margin-bottom: 20px; transform: scale(1.1); z-index: -5000 !important;" draggable="false" fetchpriority="high" alt="splash art" class="splashart-box">
+                </div>
+
+                <div class="left-column-splash " style="width: 16.5%;transform: translateX(15px);padding-top: 50px;">
+
+                    <a href="/gallery"><img class="index-buttons-splash" src="/images/frontpage/button-gallery.png" width="150" onmouseover=this.src='/images/frontpage/button-gallery.png' onmouseout=this.src='/images/frontpage/button-gallery.png' alt="gallery"></a>
+
+                    <a href="/blog/index"><img class="index-buttons-splash" src="/images/frontpage/button-blog.png" width="150" onmouseover=this.src='/images/frontpage/button-blog.png' onmouseout=this.src='/images/frontpage/button-blog.png' alt="blog"></a>
+
+
+
+                    <a href="/misc/drawbox"><img class="index-buttons-splash" src="/images/etchasketch.png" width="150" onmouseover=this.src='/images/etchasketch.webp' onmouseout=this.src='/images/etchasketch.png' alt="leave a drawing!"></a>
+
+                </div>
+
+                <div class="right-column-splash " style="width: 16.5%;transform: translateX(-15px);padding-top: 50px;">
+
+                    <a href="/misc/coolstuff"><img class="index-buttons-splash" src="/images/frontpage/button-coolstuff.png" width="150" onmouseover=this.src='/images/frontpage/button-coolstuff.png' onmouseout=this.src='/images/frontpage/button-coolstuff.png' alt="cool stuff!"></a>
+
+                    <a href="/misc/resources"><img class="index-buttons-splash" src="/images/frontpage/button-resources.png" width="150" onmouseover=this.src='/images/frontpage/button-resources.png' onmouseout=this.src='/images/frontpage/button-resources.png' alt="resources"></a>
+
+                    <a href="/misc/messageboard"><img class="index-buttons-splash" src="/images/envelope.png" width="150" onmouseover=this.src='/images/envelope.webp' onmouseout=this.src='/images/envelope.png' alt="leave a message!"></a>
+
+                    <br><br>
+                            </div>
+                            
+                            
+                            
                 </div>
 
 
@@ -95,74 +129,74 @@
                                 • <a href="#status">Status •
                                     <a href="#lastfm">Last.fm </a> •
                                     <a href="#chatbox">Chat </a> •
-                            
-                            <div style="font-size: 10px; padding: 3px; margin-top: 0px;"><a href="/updatelog">
-                                    <div id="lastmodbox2"></div>
-                                </a></div>
+
+                                    <div style="font-size: 10px; padding: 3px; margin-top: 0px;"><a href="/updatelog">
+                                            <div id="lastmodbox2"></div>
+                                        </a></div>
 
 
                         </div>
                         <img src="/images/artfight4.webp" class="rounded" style="width: 150px; height: 150px; margin-bottom: 22px;" fetchpriority="high"><br>
-                            
-<!--            welcome text box                -->
-                            
-<div class="tbox" style="height: 180px;overflow-y: scroll; padding-top: 15px;padding-left: 12px;padding-right: 6px; box-shadow: 0px 0px 5px #000e1c;margin-bottom: 10px; margin-top: -10px; font-size: 13px; line-height: 20px;">
-                    Hey there, welcome to my website! I'm Snacks, an artist and animator just carving out my own little place on the net. Thanks&nbsp;for&nbsp;visiting!
-                    <br>
-                    <hr class="small" style="width: 80%; margin-top: 5px; margin-bottom: 10px;">
 
-                    <em> Site created:<br> <i class="fa-solid fa-star" style="color: white;"></i> December&nbsp;6th,&nbsp;2023 <i class="fa-solid fa-star" style="color: white;"></i></em>
-                    <p style="font-size: 12px; line-height: 20px;">
-                        This place serves as a home for all my projects, as well as a place to share my interests, have fun, and experiment. It will always be a work in progress. <br><br>Check out the <a href="#sitemap">sitemap</a> section to navigate. Hope you enjoy exploring my site!
-                    <ul class="li-sitemap" style="margin-right: 2px; font-size: 1em;">
+                        <!--            welcome text box                -->
+
+                        <div class="tbox" style="height: 180px;overflow-y: scroll; padding-top: 15px;padding-left: 12px;padding-right: 6px; box-shadow: 0px 0px 5px #000e1c;margin-bottom: 10px; margin-top: -10px; font-size: 13px; line-height: 20px;">
+                            Hey there, welcome to my website! I'm Snacks, an artist and animator just carving out my own little place on the net. Thanks&nbsp;for&nbsp;visiting!
+                            <br>
+                            <hr class="small" style="width: 80%; margin-top: 5px; margin-bottom: 10px;">
+
+                            <em> Site created:<br> <i class="fa-solid fa-star" style="color: white;"></i> December&nbsp;6th,&nbsp;2023 <i class="fa-solid fa-star" style="color: white;"></i></em>
+                            <p style="font-size: 12px; line-height: 20px;">
+                                This place serves as a home for all my projects, as well as a place to share my interests, have fun, and experiment. It will always be a work in progress. <br><br>Check out the <a href="#sitemap">sitemap</a> section to navigate. Hope you enjoy exploring my site!
+                            <ul class="li-sitemap" style="margin-right: 2px; font-size: 1em;">
 
 
-                        <li><i class="fa-solid fa-square-check" style="color: #2ecc71;"></i> This site has:</li>
-                        <ul class="li-nested" style="font-size: 12px; line-height: 5px;">
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Swearing/mature topics </li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Image/script heavy pages</li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Mobile friendly pages <span style="font-size: 8px;">(mostly)</span></li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Majority handmade assets</li>
+                                <li><i class="fa-solid fa-square-check" style="color: #2ecc71;"></i> This site has:</li>
+                                <ul class="li-nested" style="font-size: 12px; line-height: 5px;">
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Swearing/mature topics </li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Image/script heavy pages</li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Mobile friendly pages <span style="font-size: 8px;">(mostly)</span></li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Majority handmade assets</li>
 
-                        </ul><br>
+                                </ul><br>
 
-                        <li><i class="fa-solid fa-square-xmark" style="color: #e91e63;"></i> This site does NOT have:</li>
-                        <ul class="li-nested" style="font-size: 12px; line-height: 5px;">
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">AI</li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">NSFW</li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Flashing lights</li>
-                            <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Autoplay</li>
-                        </ul>
-                    </ul>
-                    </p>
-                    
-</div>
+                                <li><i class="fa-solid fa-square-xmark" style="color: #e91e63;"></i> This site does NOT have:</li>
+                                <ul class="li-nested" style="font-size: 12px; line-height: 5px;">
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">AI</li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">NSFW</li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Flashing lights</li>
+                                    <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Autoplay</li>
+                                </ul>
+                            </ul>
+                            </p>
 
-<!--          stamps              -->
-                        
+                        </div>
+
+                        <!--          stamps              -->
+
                         <div class="tbox" style=" margin-right: auto; margin-left: auto;padding-left: 0px; padding-right: 0px;padding-top: 15px;padding-bottom: 5px;justify-content: center;
           align-content: center; width: 95%; margin-bottom: 0px;">
                             <div style="padding: 0px;">
                                 <!-- all your stamps go after this, as regular 17images -->
                                 <marquee scrollamount="4">
-                             <img src="/images/stamps/hk.png" alt="hollow knight stamp" />
-                            <img src="/images/stamps/toonlinkfan.png" alt="toon link stamp" />
-                            <img src="/images/stamps/awk.jpg" alt="awk stamp"/>
-                            <img src="/images/stamps/copy_floppy.gif" style="margin-bottom: 8px;" alt="copy floppy stamp"/>
-                            <img src="/images/stamps/wahoo.png" alt="wahoo stamp" />
-                            <img src="/images/stamps/dontfeedai.gif" style="margin-bottom: 8px;" alt="anti ai stamp"/>
-                            <img src="/images/stamps/chao.png" alt="chao stamp"/>
-                            <img src="/images/stamps/bob.gif" style="margin-bottom: 8px;" alt="bob stamp"/>
-                            <img src="/images/stamps/daftpunk2.gif" alt="daft punk stamp"/>
-                            <img src="/images/stamps/record.gif" alt="record stamp"/>
-                            <img src="/images/stamps/cohost2.gif" style="margin-bottom: 8px;" alt="cohost stamp"/>
-                            <img src="/images/stamps/strfkr.png" alt="strfkr stamp"/>
-                            <img src="/images/stamps/y2k.png" style="margin-bottom: 8px;" alt="y2k stamp"/>
-                            <img src="/images/stamps/alwayswip.png" style="margin-bottom: 8px;" alt="always a wip stamp"/>
-                            <img src="/images/stamps/bear.png" alt="bear stamp"/>
-                            <img src="/images/stamps/inrainbows.gif" alt="radiohead stamp"/>
-                            <img src="/images/stamps/rain.gif" alt="rain stamp"/>
-                            <img src="/images/stamps/ublock-now.png" style="margin-bottom: 8px;" alt=" ublock stamp"/>
+                                    <img src="/images/stamps/hk.png" alt="hollow knight stamp" />
+                                    <img src="/images/stamps/toonlinkfan.png" alt="toon link stamp" />
+                                    <img src="/images/stamps/awk.jpg" alt="awk stamp" />
+                                    <img src="/images/stamps/copy_floppy.gif" style="margin-bottom: 8px;" alt="copy floppy stamp" />
+                                    <img src="/images/stamps/wahoo.png" alt="wahoo stamp" />
+                                    <img src="/images/stamps/dontfeedai.gif" style="margin-bottom: 8px;" alt="anti ai stamp" />
+                                    <img src="/images/stamps/chao.png" alt="chao stamp" />
+                                    <img src="/images/stamps/bob.gif" style="margin-bottom: 8px;" alt="bob stamp" />
+                                    <img src="/images/stamps/daftpunk2.gif" alt="daft punk stamp" />
+                                    <img src="/images/stamps/record.gif" alt="record stamp" />
+                                    <img src="/images/stamps/cohost2.gif" style="margin-bottom: 8px;" alt="cohost stamp" />
+                                    <img src="/images/stamps/strfkr.png" alt="strfkr stamp" />
+                                    <img src="/images/stamps/y2k.png" style="margin-bottom: 8px;" alt="y2k stamp" />
+                                    <img src="/images/stamps/alwayswip.png" style="margin-bottom: 8px;" alt="always a wip stamp" />
+                                    <img src="/images/stamps/bear.png" alt="bear stamp" />
+                                    <img src="/images/stamps/inrainbows.gif" alt="radiohead stamp" />
+                                    <img src="/images/stamps/rain.gif" alt="rain stamp" />
+                                    <img src="/images/stamps/ublock-now.png" style="margin-bottom: 8px;" alt=" ublock stamp" />
                                 </marquee>
                             </div>
                         </div>
@@ -173,17 +207,17 @@
 
                 </div>
 
-                    <!-- End of Mobile Welcome -->
+                <!-- End of Mobile Welcome -->
 
 
 
                 <!--    `Featured Art    -->
-                
-<!-- lightgallery plugins -->
-    <script src="js/lightgallery.umd.js"></script>
-    <script src="js/lg-thumbnail.umd.js"></script>
-    <script src="js/lg-zoom.umd.js"></script>
-    <script src="js/lg-video.umd.js"></script>
+
+                <!-- lightgallery plugins -->
+                <script src="js/lightgallery.umd.js"></script>
+                <script src="js/lg-thumbnail.umd.js"></script>
+                <script src="js/lg-zoom.umd.js"></script>
+                <script src="js/lg-video.umd.js"></script>
 
                 <div class="boxed4" id="animatedBackground2" style="width: 100%;background: url(/images/checker-diamond-stars.png); background-size: 15%; background-position: 0% 33%;  ">
 
@@ -196,7 +230,7 @@
                     <a href="/gallery">
 
                         <img id="randomImage" class="featuredart" style="max-height: 500px; border-radius: 15px; margin-top: 10px;  max-width: 100%;        box-shadow: 0px 0px 20px #000e1c; height: auto;" fetchpriority="high" alt="featured art" /> </a>
-<noscript> <a href="/gallery/artfeed"><img src="/images/frontpage/feat4.jpg" class="featuredart" style="max-height: 500px; border-radius: 15px; margin-top: 10px;  max-width: 100%;        box-shadow: 0px 0px 20px #000e1c;" loading="lazy" alt="latest art" /> </a></noscript>
+                    <noscript> <a href="/gallery/artfeed"><img src="/images/frontpage/feat4.jpg" class="featuredart" style="max-height: 500px; border-radius: 15px; margin-top: 10px;  max-width: 100%;        box-shadow: 0px 0px 20px #000e1c;" loading="lazy" alt="latest art" /> </a></noscript>
                     <br>
 
                     <!--     `Feat Gallery       -->
@@ -235,48 +269,50 @@
                     <div id="lightgallery2">
 
                         <!--           `Latest Art - insert images here             -->
-
-<a href="/images/gallery/af5/harzuka.gif"> <img alt="2026" src="/images/gallery/af5/harzukathumb2.gif" width="220px" style="border-radius: 15px; width: 150px;  outline: none; " class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/af5/pang.png"> <img alt="2026" src="/images/gallery/af5/pangthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/af5/blip.gif"> <img alt="2026" src="/images/gallery/af5/blipthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/af5/prism.png"> <img alt="2026" src="/images/gallery/af5/prismthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/74.png"> <img alt="2025" src="/images/gallery/thumbs/74.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" /></a>
-<a href="https://www.youtube.com/watch?v=p5roaHAPuuc"> <img alt="2025" src="/images/gallery/thumbs/anim1.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" /></a>
-<a href="/images/gallery/af4/phoebe.png"> <img alt="2025" src="/images/gallery/af4/phoebethumb2.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/af4/cruz.png"> <img alt="2025" src="/images/gallery/af4/cruzthumb2.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/af4/enki.gif"> <img alt="2025" src="/images/gallery/af4/enkithumb.gif" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/72.png"> <img alt="2025" src="/images/gallery/thumbs/72.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/71.png"> <img alt="2025" src="/images/gallery/thumbs/71.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
-<a href="/images/gallery/70.png"> <img alt="2025" src="/images/gallery/thumbs/70.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
                         
+                        <a href="/images/frontpage/spb-splash.webp"> <img alt="2026" src="/images/gallery/thumbs/76.jpg" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af5/harzuka.gif"> <img alt="2026" src="/images/gallery/af5/harzukathumb2.gif" width="220px" style="border-radius: 15px; width: 150px;  outline: none; " class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af5/pang.png"> <img alt="2026" src="/images/gallery/af5/pangthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af5/blip.gif"> <img alt="2026" src="/images/gallery/af5/blipthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af5/prism.png"> <img alt="2026" src="/images/gallery/af5/prismthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/74.png"> <img alt="2025" src="/images/gallery/thumbs/74.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" /></a>
+                        <a href="https://www.youtube.com/watch?v=p5roaHAPuuc"> <img alt="2025" src="/images/gallery/thumbs/anim1.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" /></a>
+                        <a href="/images/gallery/af4/phoebe.png"> <img alt="2025" src="/images/gallery/af4/phoebethumb2.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af4/cruz.png"> <img alt="2025" src="/images/gallery/af4/cruzthumb2.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/af4/enki.gif"> <img alt="2025" src="/images/gallery/af4/enkithumb.gif" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/72.png"> <img alt="2025" src="/images/gallery/thumbs/72.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
+                        <a href="/images/gallery/71.png"> <img alt="2025" src="/images/gallery/thumbs/71.png" width="220px" style="border-radius: 15px; width: 150px;" class="rounded2" alt="gallery thumbnail" /></a>
+
                     </div>
 
-<br> 
+                    <br>
 
                     <a href="/gallery/artfeed"><i class="fa-solid fa-images" style="color: lightblue;"></i>&nbsp;Art Feed</a>
-                    
+
                 </div>
 
                 <br>
-                
-<div >
-<a href="/misc/messageboard"><img class="index-buttons" src="/images/envelope.png" width="150" onmouseover=this.src='/images/envelope.webp' onmouseout=this.src='/images/envelope.png' alt="leave a message!"></a>
-<a href="/misc/drawbox"><img class="index-buttons" src="/images/etchasketch.png" width="150" onmouseover=this.src='/images/etchasketch.webp' onmouseout=this.src='/images/etchasketch.png' alt="leave a drawing!"></a>
+
+                <div>
+                    <a href="/misc/messageboard"><img class="index-buttons" src="/images/envelope.png" width="150" onmouseover=this.src='/images/envelope.webp' onmouseout=this.src='/images/envelope.png' alt="leave a message!"></a>
+                    <a href="/misc/drawbox"><img class="index-buttons" src="/images/etchasketch.png" width="150" onmouseover=this.src='/images/etchasketch.webp' onmouseout=this.src='/images/etchasketch.png' alt="leave a drawing!"></a>
 
                 </div>
-                
+
                 <!-- web buttons -->
                 <div style="margin-bottom:5px;" class="webbuttons tooltip">
-                    
-                    <details><summary style="list-style: none;"><img src="/images/spb-current.gif" alt="Snacks' Paint Box" class="image-hover-highlight" style="cursor: pointer;" title="click to copy my button!" />                    <a href="https://neocities.org/site/snacksgg"><img src="/images/buttons/neocitiesbutton.png" alt="Snacks' Paint Box" class="image-hover-highlight" /></a> <br>
-</summary>
-                    
-                    
+
+                    <details>
+                        <summary style="list-style: none;"><img src="/images/spb-current.gif" alt="Snacks' Paint Box" class="image-hover-highlight" style="cursor: pointer;" title="click to copy my button!" /> <a href="https://neocities.org/site/snacksgg"><img src="/images/buttons/neocitiesbutton.png" alt="Snacks' Paint Box" class="image-hover-highlight" /></a> <br>
+                        </summary>
+
+
                         <textarea style="position:absolute;
 left:0;
 right:0;
 margin-left:auto;
-margin-right:auto; width:320px; height: 40px; font-size:10px;background-color:#00243B;color:white;"><a href="https://snacksgg.me/" target="_blank"><img src="https://snacksgg.me/images/spb-current.gif/"></a></textarea> </details>
+margin-right:auto; width:320px; height: 40px; font-size:10px;background-color:#00243B;color:white;"><a href="https://snacksgg.me/" target="_blank"><img src="https://snacksgg.me/images/spb-current.gif/"></a></textarea>
+                    </details>
 
                 </div> <br><br>
 
@@ -383,37 +419,38 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                 <!--  `News  -->
                 <br><br>
                 <div class="boxed4" style="margin-bottom: 30px;padding-right: 0px; line-height: 22px;margin-top: 0px;">
-                    
+
                     <!--        boxheader            -->
                     <a href="/updatelog"><img class="boxheader image-hover-highlight" style="margin-top: -50px; width: 100%;" src="/images/frontpage/boxheader-news.webp" alt="news" draggable="false" id="news"> </a> <br>
 
                     <div class="tbox" style="text-align: left;height: 350px;overflow-y: scroll; padding-top: 15px;padding-left: 12px;padding-right: 2px; box-shadow: 0px 0px 5px #000e1c;margin-bottom: 10px; margin-top: -10px;">
 
                         <!--        insert news here            -->
-<!-- template -  
+                        <!-- template -  
 <details style="cursor: pointer;"><summary><em>MONTH&nbsp;2026</em> — NEWS GOES HERE
 <div class="tbox" style="padding: 2px; padding-bottom: 2px;">
 <p style="font-size: 12px;line-height: 20px;"> MORE DETAILS GO HERE</p>  </div>     
 -->
-                        
-                        <details style="cursor: pointer;"><summary><em>July&nbsp;2026</em> — <a href="/gallery/forothers#artfight">ArtFight Drawings</a> + General Update </summary>
+
+                        <details style="cursor: pointer;">
+                            <summary><em>July&nbsp;2026</em> — <a href="/gallery/forothers#artfight">ArtFight Drawings</a> + General Update </summary>
                             <div class="tbox" style="padding: 2px; padding-bottom: 2px;">
-                            <p style="font-size: 12px;line-height: 20px;"> where did the time go.. been goin through it but feeling a bit more energized, hope to make more updates and stuff in general soon 🙏</p>
+                                <p style="font-size: 12px;line-height: 20px;"> where did the time go.. been goin through it but feeling a bit more energized, hope to make more updates and stuff in general soon 🙏</p>
                             </div>
                         </details>
 
 
-                        
+
 
                         <!-- Past News -->
                         <hr class="small" style="width: 90%;margin-left: 0;margin-bottom: 15px;margin-top: 10px;">
                         <font color="#ddd" size=2 style="line-height: 20px;">
-                            
+
                             <div class="tbox">
                                 <em>July&nbsp;2025</em> — I worked on a game jam game, <a href="https://snacksgg.itch.io/dreamsick" target="_blank">play it here!</a>
                             </div>
                             <div class="tbox" style="background:rgba(0, 0, 0, 0);">
-                            <details style="cursor: pointer;">
+                                <details style="cursor: pointer;">
                                     <summary><em>April&nbsp;2025</em> — Added <a href="/misc/drawbox">Drawing Board</a> and <a href="/misc/petpics">Pet Pics</a> pages! </summary>
                                     <div class="tbox" style="padding: 2px; padding-bottom: 2px;">
                                         <p style="font-size: 12px;line-height: 20px;">Planning: About Me and Misc page rework + more blogposts</p>
@@ -446,8 +483,8 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                     </a></div>
                 <div class="tbox" style="text-align: left;height: 300px;overflow-y: scroll; padding-top: 15px;padding-left: 12px;padding-right: 2px; box-shadow: 0px 0px 5px #000e1c; width: 100%">
 
-                    <!--       Insert BlogPosts  -->   
-<!-- template: 
+                    <!--       Insert BlogPosts  -->
+                    <!-- template: 
 <em>XX-XX-XX</em> • <br><a href="/blog/posts/">BLOG TITLE</a>
 <hr class="small" style="width: 90%;margin-left: 0;margin-bottom: 15px;margin-top: 5px;">  
 -->
@@ -466,7 +503,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                     <em>1-1-24</em> • <br><a href="/blog/posts/2024-01-02-happy-new-year">Happy New Year!</a>
 
                 </div>
-                    <a href="/blog/archive" style="margin-top: 2px;"><i class="fa-solid fa-pen-to-square" style="color: lightblue;"></i>&nbsp;All Posts</a>
+                <a href="/blog/archive" style="margin-top: 2px;"><i class="fa-solid fa-pen-to-square" style="color: lightblue;"></i>&nbsp;All Posts</a>
             </div>
 
             <div id="radiooo"></div>
@@ -477,14 +514,14 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 opacity: 1;
 background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #00121d 28px ), repeating-linear-gradient( #00375955, #003759 );">
 
-                <center>• Radio •
+                <center>• <a href="/misc/randomsong">Radio</a> •
 
 
-                                                             <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy">                        <noscript><br>JavaScript is required.</noscript>
-</lite-youtube>
-                    • VGM & Chiptune •
-                                         <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"><noscript><br>JavaScript is required.</noscript></lite-youtube>
-                    
+                    <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"> <noscript><br>JavaScript is required.</noscript>
+                    </lite-youtube>
+                    • <a href="/misc/randomvgm">VGM & Chiptune</a> •
+                    <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"><noscript><br>JavaScript is required.</noscript></lite-youtube>
+
                     <a href="javascript:void(0);" onclick="window.open('/radio.html','mywin','width=450,height=550');"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> Popout</a>
                     <br>
 
@@ -498,7 +535,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
 
 
-<!-- End of Left Column -->
+        <!-- End of Left Column -->
 
         <!--  === RIGHT COLUMN ===  -->
         <div class="right-column" style="margin-left: auto;margin-right: auto;z-index: 1;">
@@ -518,9 +555,9 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <!--       Welcome Blurb         -->
 
             <div class="boxed4 hide-on-mobile" id="animatedBackground" style="background: url(/images/checker.png); background-size: 100%;">
-                <img src="/images/welcome2.png" class="boxheader" width="230px;" alt="Welcome!"><br> 
-                <img src="/images/artfight4.webp" class="rounded" style="width: 200px; height: 200px; margin-bottom: 22px;" fetchpriority=high alt="" ><br>
-                
+                <img src="/images/welcome2.png" class="boxheader" width="230px;" alt="Welcome!"><br>
+                <img src="/images/artfight4.webp" class="rounded" style="width: 200px; height: 200px; margin-bottom: 22px;" fetchpriority=high alt=""><br>
+
                 <div class="tbox" style="height: 180px;overflow-y: scroll; padding-top: 15px;padding-left: 12px;padding-right: 6px; box-shadow: 0px 0px 5px #000e1c;margin-bottom: 10px; margin-top: -5px; font-size: 13px; line-height: 20px; width: 100%;">
                     Hey there, welcome to my website! I'm Snacks, an artist and animator just carving out my own little place on the net. Thanks&nbsp;for&nbsp;visiting!
                     <br>
@@ -550,10 +587,10 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                             <li style="line-height: 15px;list-style-type: disc !important; list-style-position: inside;">Autoplay</li>
                         </ul>
                     </ul>
-                    
+
                     </p>
-                    
-</div>
+
+                </div>
 
                 <!--     stamp marquee       -->
 
@@ -564,22 +601,21 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                             <!-- all your stamps go after this, as regular 17images -->
                             <img src="/images/stamps/hk.png" alt="hollow knight stamp" />
                             <img src="/images/stamps/toonlinkfan.png" alt="toon link stamp" />
-                            <img src="/images/stamps/awk.jpg" alt="awk stamp"/>
-                            <img src="/images/stamps/copy_floppy.gif" style="margin-bottom: 8px;" alt="copy floppy stamp"/>
+                            <img src="/images/stamps/awk.jpg" alt="awk stamp" />
+                            <img src="/images/stamps/copy_floppy.gif" style="margin-bottom: 8px;" alt="copy floppy stamp" />
                             <img src="/images/stamps/wahoo.png" alt="wahoo stamp" />
-                            <img src="/images/stamps/dontfeedai.gif" style="margin-bottom: 8px;" alt="anti ai stamp"/>
-                            <img src="/images/stamps/chao.png" alt="chao stamp"/>
-                            <img src="/images/stamps/bob.gif" style="margin-bottom: 8px;" alt="bob stamp"/>
-                            <img src="/images/stamps/daftpunk2.gif" alt="daft punk stamp"/>
-                            <img src="/images/stamps/record.gif" alt="record stamp"/>
-                            <img src="/images/stamps/cohost2.gif" style="margin-bottom: 8px;" alt="cohost stamp"/>
-                            <img src="/images/stamps/strfkr.png" alt="strfkr stamp"/>
-                            <img src="/images/stamps/y2k.png" style="margin-bottom: 8px;" alt="y2k stamp"/>
-                            <img src="/images/stamps/alwayswip.png" style="margin-bottom: 8px;" alt="always a wip stamp"/>
-                            <img src="/images/stamps/bear.png" alt="bear stamp"/>
-                            <img src="/images/stamps/inrainbows.gif" alt="radiohead stamp"/>
-                            <img src="/images/stamps/rain.gif" alt="rain stamp"/>
-                            <img src="/images/stamps/ublock-now.png" style="margin-bottom: 8px;" alt=" ublock stamp"/>
+                            <img src="/images/stamps/dontfeedai.gif" style="margin-bottom: 8px;" alt="anti ai stamp" />
+                            <img src="/images/stamps/chao.png" alt="chao stamp" />
+                            <img src="/images/stamps/bob.gif" style="margin-bottom: 8px;" alt="bob stamp" />
+                            <img src="/images/stamps/daftpunk2.gif" alt="daft punk stamp" />
+                            <img src="/images/stamps/record.gif" alt="record stamp" />
+                            <img src="/images/stamps/cohost2.gif" style="margin-bottom: 8px;" alt="cohost stamp" />
+                            <img src="/images/stamps/strfkr.png" alt="strfkr stamp" />
+                            <img src="/images/stamps/alwayswip.png" style="margin-bottom: 8px;" alt="always a wip stamp" />
+                            <img src="/images/stamps/bear.png" alt="bear stamp" />
+                            <img src="/images/stamps/inrainbows.gif" alt="radiohead stamp" />
+                            <img src="/images/stamps/rain.gif" alt="rain stamp" />
+                            <img src="/images/stamps/ublock-now.png" style="margin-bottom: 8px;" alt=" ublock stamp" />
                         </div>
 
 
@@ -591,6 +627,17 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             </div>
 
+             <!--      fake desktop          -->
+
+            <div class="boxed4" style="background-image: url(/images/downloadin.png); background-size: cover;">
+                <a href="https://record.club/snacksgg/releases" target="_blank"><img src="/images/buttons/desktop1.png" class="image-hover-highlight" style="width: 30%;" alt="album catalog"></a>
+                <a href="https://www.backloggd.com/u/snacksgg/games/" target="_blank"><img src="/images/buttons/desktop2.png" class="image-hover-highlight" style="width: 30%;" alt="game catalog"></a>
+
+
+                <!--         album of the moment   aotm        -->
+                <a href="/misc/aotm"><img src="/images/buttons/desktop3.png" class="image-hover-highlight" style="width: 30%;" alt="album of the moment"></a>
+            </div>
+
 
             <!--       Status.cafe Status         -->
 
@@ -600,15 +647,15 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
                 <div style="background:rgba(0,0,0,.5); border-radius: 15px; font-size: 14px;">
                     <div id="statuscafe" style="margin-top: 0px; line-height: 23px;">
-                        
+
                         <div id="statuscafe-username"></div>
                         <noscript>JavaScript is required.</noscript>
                         <div id="statuscafe-content"></div>
-<!--              <div class="tbox">  Currently... <br> <span style="font-size: 12px; text-align: left;">
+                        <!--              <div class="tbox">  Currently... <br> <span style="font-size: 12px; text-align: left;">
                                                <i class="fa-solid fa-gamepad" style="color: rgb(255, 255, 255);"></i><i>playing</i><br><br> </span>
                     </div>-->
                     </div>
-                    
+
                     <script src="https://status.cafe/current-status.js?name=snacksgg" defer></script>
 
                 </div>
@@ -630,17 +677,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                 <a href="https://last.fm/user/snacksgg" target="_blank"><img src="https://lastfm-recently-played.jeffreyca.workers.dev/svg?user=snacksgg&amp;theme=legacy&amp;radius=15&amp;logo=0&amp;footer=stats&amp;bg_color=3b0b00&amp;border=none" alt="last.fm recently played" style="margin-left:auto; margin-right:auto; padding-top: 10px;padding-bottom:10px; min-height: 180px;" onerror="this.src='/images/404-lastfm.png';"></a>
             </div>
 
-                        <!--      fake desktop          -->
-
-            <div class="boxed4" style="background-image: url(/images/downloadin.png); background-size: cover;">
-                <a href="https://record.club/snacksgg/releases" target="_blank"><img src="/images/buttons/desktop1.png" class="image-hover-highlight" style="width: 30%;"alt="album catalog"></a>
-                <a href="https://www.backloggd.com/u/snacksgg/games/" target="_blank"><img src="/images/buttons/desktop2.png" class="image-hover-highlight" style="width: 30%;"alt="game catalog"></a>
-
-
-                <!--         album of the moment   aotm        -->
-                <a href="/misc/aotm"><img src="/images/buttons/desktop3.png" class="image-hover-highlight" style="width: 30%;" alt="album of the moment"></a>
-            </div>
-            
+           
             <!-- Chatbox -->
             <div class="boxed4" style="background: url(/images/checker.png); background-size: 70%;animation: animatedBackground 1000s linear infinite; ">
                 <a href="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" target="_blank"><img class="boxheader image-hover-highlight" style="margin-bottom: 0px; margin-top: -55px;" src="/images/frontpage/boxheader-chat.webp" alt="chatbox" draggable="false" id="chatbox"> </a>
@@ -653,10 +690,10 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             <!-- Webrings -->
             <!--   boxheader     -->
-            <img class="boxheader " style="margin-bottom: -30px; margin-top: -20px;" src="/images/frontpage/boxheader-webrings.webp" alt="webrings" draggable="false" id="webrings">
+            <img class="boxheader" style="margin-bottom: -30px; margin-top: -20px;" src="/images/frontpage/boxheader-webrings.webp" alt="webrings" draggable="false" id="webrings">
 
             <!--    webrings iframe    -->
-            <iframe src="https://snacksgg.neocities.org/webrings" style="background-image: url(/images/patterns/tilesw10.png);border:0;border-radius: 15px;outline: 5px solid #000e1c; overflow:scroll; margin-right: 15px; padding-left: 8px; outline: 5px solid #000e1c; text-align: center; text-decoration: none; display: inline-block; font-weight: bolder; text-decoration-line: none pointer-events: none; font-size: 16px; width: 90%; height: 300px;" loading="lazy" title="Webrings" ></iframe>
+            <iframe src="https://snacksgg.neocities.org/webrings" style="background-image: url(/images/patterns/tilesw10.png); border:0;border-radius: 15px;outline: 5px solid #000e1c; overflow:scroll; margin-right: 15px; padding-left: 8px; outline: 5px solid #000e1c; text-align: center; text-decoration: none; display: inline-block; font-weight: bolder; text-decoration-line: none pointer-events: none; font-size: 16px; width: 90%; height: 300px;" loading="lazy" title="Webrings"></iframe>
 
             <!--       Puma         -->
 
@@ -666,26 +703,26 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                 </div>
 
             </div>
-            
-            
- 
+
+
+
 
         </div>
-            
-            
-<!--    mobile - footer header links       -->
-            <div class="boxed4  show-on-mobile animatedBackground" style="background: url(/images/checker.png); background-size: 80%; width: 100%; padding: 10px;" id="animatedBackground">
-            
+
+
+        <!--    mobile - footer header links       -->
+        <div class="boxed4  show-on-mobile animatedBackground" style="background: url(/images/checker.png); background-size: 80%; width: 100%; padding: 10px;" id="animatedBackground">
+
             <div class="tbox" style="margin: 0;">
-                            <a href="#"><button style="margin: 2px; margin-bottom: 5px;color: lightblue;" type="button">HOME</button></a>
-                            <a href="/about"><button style="margin: 2px; margin-bottom: 5px;">ABOUT</button></a>
-                            <a href="/gallery"><button style="margin: 2px; margin-bottom: 5px;">GALLERY</button></a> 
-                            <a href="/commissions"><button style="margin: 2px;margin-bottom: 5px;">COMMISSIONS</button></a>
-                            <a href="/misc"><button style="margin: 2px;margin-bottom: 5px; ">MISC</button></a>
-</div>
-</div>    
-            
-            
+                <a href="#"><button style="margin: 2px; margin-bottom: 5px;color: lightblue;" type="button">HOME</button></a>
+                <a href="/about"><button style="margin: 2px; margin-bottom: 5px;">ABOUT</button></a>
+                <a href="/gallery"><button style="margin: 2px; margin-bottom: 5px;">GALLERY</button></a>
+                <a href="/commissions"><button style="margin: 2px;margin-bottom: 5px;">COMMISSIONS</button></a>
+                <a href="/misc"><button style="margin: 2px;margin-bottom: 5px; ">MISC</button></a>
+            </div>
+        </div>
+
+
         </div>
 
 
@@ -764,20 +801,17 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             }
 
             stampshuffle();
-                 
-   // for custom neocities thumbnail, >  
-            
- if (navigator.userAgent === "Screenjesus") {document.body.innerHTML = '<img src="/images/frontpage/thumb.png" style="width:100vw;height:100vh;object-fit:cover;">'; } 
-            
-            
 
+            // for custom neocities thumbnail, >  if (navigator.userAgent === "Screenjesus") { document.body.innerHTML = '<img src="/images/frontpage/thumb.png" style="width:100vw;height:100vh;object-fit:cover;">';}
+
+            
         </script>
 
 
-    <script src="/js/lite-yt-embed/lite-yt-embed.js" defer></script>
-    
-<!--  End of Combined Scripts  -->
-    
+        <script src="/js/lite-yt-embed/lite-yt-embed.js" defer></script>
+
+        <!--  End of Combined Scripts  -->
+
         <!--  End of Body & Main  -->
     </body>
 </main>
@@ -785,10 +819,10 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
 
 <!-- Footer -->
-          
+
 <footer style="overflow: hidden;">
-    
-    
+
+
 
     <div class="left footertexts" style="position: float; padding-top:65px;cursor: default; display: block;">© snacksgg <script>
             document.write(new Date().getFullYear());
@@ -806,11 +840,11 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
         <a href="https://discord.gg/QAhaWEFm8x" target="_blank" style="margin-right: 50px;"><img src="/images/sm-discord.png" alt="Discord" style="width:50px;height:50px;" class="sm"></a>
 
         <span class="hide-on-mobile">
-        • <a href="/">Home</a> •
-        <a href="/about">About</a> •
-        <a href="/gallery.html">Gallery</a> •
-        <a href="/commissions.html">Commissions</a> •
-        <a href="/misc.html">Misc</a> • </span>
+            • <a href="/">Home</a> •
+            <a href="/about">About</a> •
+            <a href="/gallery.html">Gallery</a> •
+            <a href="/commissions.html">Commissions</a> •
+            <a href="/misc.html">Misc</a> • </span>
     </div>
 </footer>
 

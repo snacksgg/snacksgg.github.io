@@ -121,6 +121,9 @@ const messages = [
     	`here, have a medkit <img src="/blog/images/header/medkit.png" width="80px"style="vertical-align: middle;">`,
     	`so... <img src="/blog/images/header/starbit.png" width="20px"style="vertical-align: middle;"> <font color="purple">chunks</font> , huh?`,
 
+    /* ============= headers with text and source ============= */
+    	`is that your job? to eat a cereal? <font color="lightblue" size="2">(<a href="https://www.youtube.com/watch?v=5sQ8ll8duw0" target="_blank">x</a>)</font>`,
+
     /* ============= headers with text only ============= */
     
 	`WELCOME TO BONUS STAGE!`,
@@ -170,6 +173,7 @@ const messages = [
 	`so tired of being so tired`,
 	`think you can throw my piece up there?`,
 	`i just found 12 bricks`,
+	`watch for rolling rocks`,
 	`bweh`,
 	`you got any bear claws?`,
 	`you got any apple fritters?`,
@@ -183,8 +187,9 @@ const messages = [
 	`so very sleepy`,
 	`dinner.`,
 	`you gotta draaaaaw somethin'!`,
-	`gimme a hug, man`,
-	`what can you say about carlton? he was carlton`,
+	`coin flip is sacred`,
+	`if wendell doesn't eat, nobody eats.`,
+	`what can you say about carlton? he was carlton `,
 	`i feel just like a purple pikmin`,
 	`check it out i'm in the house like carpet`,
 	`like a fish`,
@@ -240,9 +245,9 @@ const messages = [
 	`everybody tells me that it's cool to be a cat`,
 	`buh`,
 	`guh`,
-	`sauce sauce sauce`,
 	`yuh`,
 	`huh`,
+	`esnupi ❨･¨⬮`,
 	` 🦍 Inner gorilla is unleashed. Ooh-Ahh-Ahh! (Can't be removed)`,
 	`fresh from the juice!`,
 	`wandadadadadada wandadadadadada`,
