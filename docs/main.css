@@ -1719,11 +1719,11 @@ box-shadow: 0 0 0 2px transparent;
 
 
         border-radius: 5px;
-        filter: brightness(110%);
-        -webkit-filter: brightness(110%);
-        -moz-filter: brightness(110%);
-        -o-filter: brightness(110%);
-        -ms-filter: brightness(110%);
+        filter: brightness(105%);
+        -webkit-filter: brightness(105%);
+        -moz-filter: brightness(105%);
+        -o-filter: brightness(105%);
+        -ms-filter: brightness(105);
         -webkit-transition: all 0.10s;
         transition: all 0.10s;
         transform: scale(1.05);
