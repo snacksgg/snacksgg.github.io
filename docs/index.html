@@ -418,7 +418,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
                 <!--  `News  -->
                 <br><br>
-                <div class="boxed4" style="margin-bottom: 30px;padding-right: 0px; line-height: 22px;margin-top: 0px;">
+                <div class="boxed4" style="margin-bottom: 30px;padding-right: 0px; line-height: 22px;margin-top: -35px;">
 
                     <!--        boxheader            -->
                     <a href="/updatelog"><img class="boxheader image-hover-highlight" style="margin-top: -50px; width: 100%;" src="/images/frontpage/boxheader-news.webp" alt="news" draggable="false" id="news"> </a> <br>
@@ -641,7 +641,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             <!--       Status.cafe Status         -->
 
-            <div class="boxed4" id="animatedBackground" style="background: url(/images/checker.png); background-size: 50%;animation: animatedBackground 1000s linear infinite; min-height: 160px; "> <a href="https://status.cafe/users/snacksgg" target="_blank">
+            <div class="boxed4" id="animatedBackground" style="background: url(/images/checker.png); background-size: 50%;animation: animatedBackground 1000s linear infinite; min-height: 160px; margin-top: 5px;"> <a href="https://status.cafe/users/snacksgg" target="_blank">
 
                     <img class="boxheader image-hover-highlight" style="margin-bottom: -0px; margin-top: -50px;" src="/images/frontpage/boxheader-status.webp" alt="status" draggable="false" id="status"> </a>
 
@@ -665,7 +665,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <!--       lastfm img version    -->
 
 
-            <div class="boxed4" style="background: url(/images/checkersmall3.jpg); background-size: 10%;animation: animatedBackground 1000s linear infinite; padding-top: 0px;padding-bottom: 0px;background-color: 3b0b00; ">
+            <div class="boxed4" style="background: url(/images/checkersmall3.jpg); background-size: 10%;animation: animatedBackground 1000s linear infinite; padding-top: 0px;padding-bottom: 0px;background-color: 3b0b00; margin-top: 0px;">
 
                 <!--     boxheader       -->
 
@@ -682,7 +682,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <div class="boxed4" style="background: url(/images/checker.png); background-size: 70%;animation: animatedBackground 1000s linear infinite; ">
                 <a href="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" target="_blank"><img class="boxheader image-hover-highlight" style="margin-bottom: 0px; margin-top: -55px;" src="/images/frontpage/boxheader-chat.webp" alt="chatbox" draggable="false" id="chatbox"> </a>
 
-                <iframe src="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" width="100%" height="400" allowtransparency="yes" allow="autoplay" frameborder="0" marginheight="0" marginwidth="0" scrolling="auto" style="border-radius: 15px;margin-top: 0px;" title="Chatbox"></iframe>
+                <iframe src="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" width="100%" height="350" allowtransparency="yes" allow="autoplay" frameborder="0" marginheight="0" marginwidth="0" scrolling="auto" style="border-radius: 15px;margin-top: 0px;" title="Chatbox"></iframe>
             </div>
 
 
@@ -690,10 +690,10 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             <!-- Webrings -->
             <!--   boxheader     -->
-            <img class="boxheader" style="margin-bottom: -30px; margin-top: -20px;" src="/images/frontpage/boxheader-webrings.webp" alt="webrings" draggable="false" id="webrings">
+            <img class="boxheader" style="margin-bottom: -30px; margin-top: -40px;" src="/images/frontpage/boxheader-webrings.webp" alt="webrings" draggable="false" id="webrings">
 
             <!--    webrings iframe    -->
-            <iframe src="https://snacksgg.neocities.org/webrings" style="background-image: url(/images/patterns/tilesw10.png); border:0;border-radius: 15px;outline: 5px solid #000e1c; overflow:scroll; margin-right: 15px; padding-left: 8px; outline: 5px solid #000e1c; text-align: center; text-decoration: none; display: inline-block; font-weight: bolder; text-decoration-line: none pointer-events: none; font-size: 16px; width: 90%; height: 300px;" loading="lazy" title="Webrings"></iframe>
+            <iframe src="https://snacksgg.neocities.org/webrings" style="background-image: url(/images/patterns/tilesw10.png); border:0;border-radius: 15px;outline: 5px solid #000e1c; overflow:scroll; margin-right: 15px; padding-left: 8px; outline: 5px solid #000e1c; text-align: center; text-decoration: none; display: inline-block; font-weight: bolder; text-decoration-line: none pointer-events: none; font-size: 16px; width: 90%; height: 300px; " loading="lazy" title="Webrings"></iframe>
 
             <!--       Puma         -->
 
@@ -802,9 +802,9 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             stampshuffle();
 
-            // for custom neocities thumbnail, >  if (navigator.userAgent === "Screenjesus") { document.body.innerHTML = '<img src="/images/frontpage/thumb.png" style="width:100vw;height:100vh;object-fit:cover;">';}
+            // for custom neocities thumbnail, >  
 
-            
+            if (navigator.userAgent === "Screenjesus") { document.body.innerHTML = '<img src="/images/frontpage/thumb.png" style="width:100vw;height:100vh;object-fit:cover;">';}
         </script>
 
 
