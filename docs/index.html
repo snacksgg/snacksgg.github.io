@@ -585,13 +585,12 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                     
 <!--         radio volume slider           -->
 
-                        <input type="range" id="yt-volume" class="slider" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume.value=this.value" style="margin-top:0px; margin-right: auto; margin-left: auto;"><output name="CurrentVolume" id="CurrentVolume" for="CurrentVolume" style="display: inline-block; min-width: 35px;">50</output><br>
+                                                <label for="yt-volume"><i class="fa-solid fa-volume" style="color: white;"></i> </label><input type="range" id="yt-volume" class="slider" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume.value=this.value" style="margin-top:0px; margin-right: auto; margin-left: auto;"><output name="CurrentVolume" id="CurrentVolume" for="CurrentVolume" style="display: inline-block; min-width: 35px;">50</output><br>
                     
                     <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy" js-api> <noscript><br>JavaScript is required.</noscript>
                     </lite-youtube>
                     
                     <div class="volume-controls">
-                        <label for="yt-volume"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
 
                     </div>
                     
@@ -603,8 +602,9 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
                      <!--         vgm/chiptune volume slider           -->
 
                                         <div class="volume-controls">
-                                            <label for="yt-volume-2"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
-                                            <input type="range" id="yt-volume-2" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume2.value=this.value" style="margin-top:0px;"><output name="CurrentVolume" id="CurrentVolume2" for="CurrentVolume2" style="display: inline-block; min-width: 35px;">50</output><br>
+                                           
+                                                                    <label for="yt-volume"><i class="fa-solid fa-volume" style="color: white;"></i> </label>
+<input type="range" id="yt-volume-2" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume2.value=this.value" style="margin-top:0px;"><output name="CurrentVolume" id="CurrentVolume2" for="CurrentVolume2" style="display: inline-block; min-width: 35px;">50</output><br>
                                         </div>
                     
                     <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy" js-api><noscript><br>JavaScript is required.</noscript></lite-youtube>
