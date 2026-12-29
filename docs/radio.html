@@ -3,29 +3,96 @@
 
 <head>
     <title>Snacks' Paint Box</title>
+
+    <!--  Meta  -->
+
     <meta charset="utf-8" />
     <meta content="Snacks' Paint Box" property="og:title" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta content="Art by snacksgg" property="og:description" />
     <meta content="https://snacksgg.me/" property="og:url" />
     <meta content="/images/embedthumb.png" property="og:image" />
     <meta content="#062c40" data-react-helmet="true" name="theme-color" />
-    <link rel="preload" as="style" href="main.css">
+    <meta name="description" content="Snacks' Paint Box, homepage for art and other projects by snacksgg">
+    <!--  Link/ Stylesheets  -->
     <link href="./main.css" rel="stylesheet" />
-    <link rel="icon" href="/images/favicon.svg">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Prompt">
+    <link rel="icon"  type="image/x-icon" href="/images/favicon.svg">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Prompt" fetchpriority="high">
+    <link type="text/css" rel="stylesheet" href="/css/lightgallery-bundle.css" />
     <link rel="stylesheet" href="/js/lite-yt-embed/lite-yt-embed.css" />
+    <link rel="stylesheet" href="https://cdring.neocities.org/cdring/onionring.css">
 
-    
-    <script src="/js/lite-yt-embed/lite-yt-embed.js"></script>
+    <!--  Scripts  -->
+
+    <script src="https://kit.fontawesome.com/712948e023.js" crossorigin="anonymous"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
 
 </head>
-
 
 <main><body style="background:#000e1c;">
 
 
         
+                <style>/*    slider styling*/
+
+.slider {
+    width: 150px;
+    margin: 3px 0;
+    background-color: transparent;
+    -webkit-appearance: none !important;
+    appearance: none;
+        box-shadow: 0px 0px 10px black;
+
+}
+
+.slider:focus {
+    outline: none;
+}
+
+.slider::-webkit-slider-runnable-track {
+    background: #003759;
+    border: 0;
+    border-radius: 25px;
+    width: 100%;
+    height: 10px;
+    cursor: pointer;
+    -webkit-appearance: none !important;
+}
+
+.slider::-webkit-slider-thumb {
+    margin-top: -5px;
+    width: 34px;
+    height: 20px;
+    background: #2d7ba6;
+    border: 3px solid #00243b;
+    border-radius: 5px;
+    cursor: pointer;
+    -webkit-appearance: none !important;
+}
+
+.slider:focus::-webkit-slider-runnable-track {
+    background: #004069;
+}
+
+/* Firefox */
+.slider::-moz-range-track {
+    background: #003759;
+    border: 0;
+    border-radius: 25px;
+    width: 100%;
+    height: 8px;
+    cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+    width: 34px;
+    height: 16px;
+    background: #2d7ba6;
+    border: 3px solid #00243b;
+    border-radius: 5px;
+    cursor: pointer;
+}
+        </style>
         
         
         
@@ -34,15 +101,40 @@
 <!--  Music Players  -->
 
 <div class="boxed4" style="width: 90%;">
-    <center>• Radio •
-<lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 40vh;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"></lite-youtube>
-• VGM & Chiptune •
-                                         <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"></lite-youtube>
-        </center>
+<!--       radio         -->
+
+                <center>• <a href="/misc/randomsong">Radio</a> • <br>
+                    
+<!--         radio volume slider           -->
+
+                        <input type="range" id="yt-volume" class="slider" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume.value=this.value" style="margin-top:0px; margin-right: auto; margin-left: auto;"><output name="CurrentVolume" id="CurrentVolume" for="CurrentVolume" style="display: inline-block; min-width: 35px;">50</output><br>
+                    
+                    <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px; max-width: 512px;" loading="lazy" js-api> <noscript><br>JavaScript is required.</noscript>
+                    </lite-youtube>
+                    
+                    <div class="volume-controls">
+                        <label for="yt-volume"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
+
+                    </div>
+                    
+<!--         vgm & chiptune           -->
+                    
+                    
+                    • <a href="/misc/randomvgm">VGM & Chiptune</a> • <br>
+                    
+                     <!--         vgm/chiptune volume slider           -->
+
+                                        <div class="volume-controls">
+                                            <label for="yt-volume-2"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
+                                            <input type="range" id="yt-volume-2" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume2.value=this.value" style="margin-top:0px;"><output name="CurrentVolume" id="CurrentVolume2" for="CurrentVolume2" style="display: inline-block; min-width: 35px;">50</output><br>
+                                        </div>
+                    
+                    <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;max-width: 512px;" loading="lazy" js-api><noscript><br>JavaScript is required.</noscript></lite-youtube>
     
 </div>
         
-    
+            <script src="/js/lite-yt-embed/lite-yt-embed.js" defer></script>
+
     
    
                     </body>

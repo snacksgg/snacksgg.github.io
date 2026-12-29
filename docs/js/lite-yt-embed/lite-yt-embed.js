@@ -4,6 +4,19 @@
  *   You need to replace YOUR_YOUTUBE_DATA_API_KEY with your actual API key
  *
  */
+
+
+
+
+
+
+
+
+
+
+
+
+
 class LiteYTEmbed extends HTMLElement {
     connectedCallback() {
         this.playlistId = this.getAttribute('playlistid');
@@ -126,8 +139,11 @@ class LiteYTEmbed extends HTMLElement {
                 playerVars: paramsObj,
                 events: {
                     'onReady': event => {
+    const initialVol = document.getElementById('yt-volume')?.value ?? 50;
+    event.target.setVolume(Number(initialVol));
                         event.target.playVideo();
                         resolve(player);
+
                     }
                 }
             });
@@ -160,6 +176,8 @@ class LiteYTEmbed extends HTMLElement {
         this.append(iframeEl);
 
         iframeEl.focus();
+        
+        
     }
 
     createBasicIframe(){
@@ -172,6 +190,12 @@ class LiteYTEmbed extends HTMLElement {
         iframeEl.src = `https://www.youtube-nocookie.com/embed/${encodeURIComponent(this.videoId)}?${this.getParams().toString()}`;
         return iframeEl;
     }
+    
+    
+
+
+// To get the current volume of the player use this method:
+// player.getVolume()
 
     upgradePosterImage() {
         setTimeout(() => {
@@ -191,3 +215,45 @@ class LiteYTEmbed extends HTMLElement {
 }
 
 customElements.define('lite-youtube', LiteYTEmbed);
+
+    // volume slider attempt
+
+
+    
+            
+            
+            
+            
+const players = document.querySelectorAll('lite-youtube');
+const sliders = [
+    document.getElementById('yt-volume'),
+    document.getElementById('yt-volume-2')
+];
+
+players.forEach((liteYT, index) => {
+    const slider = sliders[index];
+    if (!slider) return;
+
+    liteYT.volumeSlider = slider;
+
+    slider.addEventListener('click', (e) => e.stopPropagation());
+
+    slider.addEventListener('input', async (e) => {
+        const volume = Number(e.target.value);
+        const player = await liteYT.getYTPlayer();
+
+        if (player && typeof player.setVolume === 'function') {
+            player.setVolume(volume);
+        }
+    });
+});
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            

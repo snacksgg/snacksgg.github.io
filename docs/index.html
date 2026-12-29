@@ -16,7 +16,7 @@
     <meta name="description" content="Snacks' Paint Box, homepage for art and other projects by snacksgg">
     <!--  Link/ Stylesheets  -->
     <link href="./main.css" rel="stylesheet" />
-    <link rel="icon" href="/images/favicon.svg">
+    <link rel="icon"  type="image/x-icon" href="/images/favicon.svg">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Prompt" fetchpriority="high">
     <link type="text/css" rel="stylesheet" href="/css/lightgallery-bundle.css" />
     <link rel="stylesheet" href="/js/lite-yt-embed/lite-yt-embed.css" />
@@ -25,6 +25,7 @@
     <!--  Scripts  -->
 
     <script src="https://kit.fontawesome.com/712948e023.js" crossorigin="anonymous"></script>
+<script src="https://www.youtube.com/iframe_api"></script>
 
 </head>
 
@@ -53,7 +54,69 @@
 
     <body>
 
+<!-- ===inline styles=== -->
+        
+        <style>/*    slider styling*/
 
+.slider {
+    width: 150px;
+    margin: 3px 0;
+    background-color: transparent;
+    -webkit-appearance: none !important;
+    appearance: none;
+        box-shadow: 0px 0px 10px black;
+
+}
+
+.slider:focus {
+    outline: none;
+}
+
+.slider::-webkit-slider-runnable-track {
+    background: #003759;
+    border: 0;
+    border-radius: 25px;
+    width: 100%;
+    height: 10px;
+    cursor: pointer;
+    -webkit-appearance: none !important;
+}
+
+.slider::-webkit-slider-thumb {
+    margin-top: -5px;
+    width: 34px;
+    height: 20px;
+    background: #2d7ba6;
+    border: 3px solid #00243b;
+    border-radius: 5px;
+    cursor: pointer;
+    -webkit-appearance: none !important;
+}
+
+.slider:focus::-webkit-slider-runnable-track {
+    background: #004069;
+}
+
+/* Firefox */
+.slider::-moz-range-track {
+    background: #003759;
+    border: 0;
+    border-radius: 25px;
+    width: 100%;
+    height: 8px;
+    cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+    width: 34px;
+    height: 16px;
+    background: #2d7ba6;
+    border: 3px solid #00243b;
+    border-radius: 5px;
+    cursor: pointer;
+}
+        </style>
+        
         <!--    no JS stylings + Warning    -->
         <noscript>
             <style>
@@ -79,6 +142,8 @@
                 
                         <div class="content-with-sidebars" style="margin:auto; width: 100%;">
 
+<!--            splash art (text, paintbox, and buttons)                -->
+                            
                 <div class="main-column-splash"  style="width: 66%; margin-right: auto; z-index: -500;">
                     <img src="/images/frontpage/spb-splash-small.webp" width="100%" style="border-radius: 15px; margin-bottom: 20px; transform: scale(1.1); z-index: -5000 !important;" draggable="false" fetchpriority="high" alt="splash art" class="splashart-box">
                 </div>
@@ -101,7 +166,7 @@
 
                     <a href="/misc/resources"><img class="index-buttons-splash image-hover-highlight" src="/images/frontpage/button-resources.png" width="150" onmouseover=this.src='/images/frontpage/button-resources.png' onmouseout=this.src='/images/frontpage/button-resources.png' alt="resources"></a>
 
-                    <a href="/misc/messageboard"><img class="index-buttons-splash image-hover-highlight" src="/images/envelope.png" width="150" onmouseover=this.src='/images/envelope.webp' onmouseout=this.src='/images/envelope.png' alt="leave a message!"></a>
+                    <a href="/misc/messageboard"><img class="index-buttons-splash" src="/images/envelope.png" width="150" onmouseover=this.src='/images/envelope.webp' onmouseout=this.src='/images/envelope.png' alt="leave a message!"></a>
 
                     <br><br>
                             </div>
@@ -270,8 +335,8 @@
 
                         <!--           `Latest Art - insert images here             -->
                         
+                        <a href="/images/gallery/77.png"> <img alt="2026" src="/images/gallery/thumbs/77.jpg" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
                         <a href="/images/frontpage/spb-splash.webp"> <img alt="2026" src="/images/gallery/thumbs/76.jpg" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
-                        <a href="/images/gallery/af5/harzuka.gif"> <img alt="2026" src="/images/gallery/af5/harzukathumb2.gif" width="220px" style="border-radius: 15px; width: 150px;  outline: none; " class="rounded2" alt="gallery thumbnail" /></a>
                         <a href="/images/gallery/af5/pang.png"> <img alt="2026" src="/images/gallery/af5/pangthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
                         <a href="/images/gallery/af5/blip.gif"> <img alt="2026" src="/images/gallery/af5/blipthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
                         <a href="/images/gallery/af5/prism.png"> <img alt="2026" src="/images/gallery/af5/prismthumb2.png" width="220px" style="border-radius: 15px; width: 150px; overflow: hidden; " class="rounded2" alt="gallery thumbnail" /></a>
@@ -418,7 +483,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
                 <!--  `News  -->
                 <br><br>
-                <div class="boxed4" style="margin-bottom: 30px;padding-right: 0px; line-height: 22px;margin-top: -35px;">
+                <div class="boxed4" style="margin-bottom: 30px;padding-right: 0px; line-height: 22px;margin-top: -10px;">
 
                     <!--        boxheader            -->
                     <a href="/updatelog"><img class="boxheader image-hover-highlight" style="margin-top: -50px; width: 100%;" src="/images/frontpage/boxheader-news.webp" alt="news" draggable="false" id="news"> </a> <br>
@@ -513,16 +578,41 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <div class="boxed4" style="background-color: #00121d;
 opacity: 1;
 background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #00121d 28px ), repeating-linear-gradient( #00375955, #003759 );">
+                
+<!--       radio         -->
 
-                <center>• <a href="/misc/randomsong">Radio</a> •
+                <center>• <a href="/misc/randomsong">Radio</a> • <br>
+                    
+<!--         radio volume slider           -->
 
-
-                    <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"> <noscript><br>JavaScript is required.</noscript>
+                        <input type="range" id="yt-volume" class="slider" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume.value=this.value" style="margin-top:0px; margin-right: auto; margin-left: auto;"><output name="CurrentVolume" id="CurrentVolume" for="CurrentVolume" style="display: inline-block; min-width: 35px;">50</output><br>
+                    
+                    <lite-youtube playlistid="PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" params="listType=playlist&list=PLmLtU7F7y0CH23FNNqZWs0cAbDw-BCrn-" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy" js-api> <noscript><br>JavaScript is required.</noscript>
                     </lite-youtube>
-                    • <a href="/misc/randomvgm">VGM & Chiptune</a> •
-                    <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy"><noscript><br>JavaScript is required.</noscript></lite-youtube>
+                    
+                    <div class="volume-controls">
+                        <label for="yt-volume"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
 
-                    <a href="javascript:void(0);" onclick="window.open('/radio.html','mywin','width=450,height=550');"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> Popout</a>
+                    </div>
+                    
+<!--         vgm & chiptune           -->
+                    
+                    
+                    • <a href="/misc/randomvgm">VGM & Chiptune</a> • <br>
+                    
+                     <!--         vgm/chiptune volume slider           -->
+
+                                        <div class="volume-controls">
+                                            <label for="yt-volume-2"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> </label>
+                                            <input type="range" id="yt-volume-2" min="0" max="100" value="50" class="slider" oninput="volume = this.value; CurrentVolume2.value=this.value" style="margin-top:0px;"><output name="CurrentVolume" id="CurrentVolume2" for="CurrentVolume2" style="display: inline-block; min-width: 35px;">50</output><br>
+                                        </div>
+                    
+                    <lite-youtube playlistid="PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" params="listType=playlist&list=PLmLtU7F7y0CEpGK2fueNxS7UfeXWC7wFV" style="border-radius: 15px;height: 215px;box-shadow: 0px 0px 15px #000e1c; margin-bottom: 10px;" loading="lazy" js-api><noscript><br>JavaScript is required.</noscript></lite-youtube>
+
+                    
+                   
+ 
+                    <a href="javascript:void(0);" onclick="window.open('/radio.html','mywin','width=450,height=600');"><i class="fa-solid fa-up-right-from-square" style="color: lightblue;"></i> Popout</a>
                     <br>
 
 
@@ -641,7 +731,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
 
             <!--       Status.cafe Status         -->
 
-            <div class="boxed4" id="animatedBackground" style="background: url(/images/checker.png); background-size: 50%;animation: animatedBackground 1000s linear infinite; min-height: 160px; margin-top: 5px;"> <a href="https://status.cafe/users/snacksgg" target="_blank">
+            <div class="boxed4" id="animatedBackground" style="background: url(/images/checker.png); background-size: 50%;animation: animatedBackground 1000s linear infinite; min-height: 160px; margin-top: 20px;"> <a href="https://status.cafe/users/snacksgg" target="_blank">
 
                     <img class="boxheader image-hover-highlight" style="margin-bottom: -0px; margin-top: -50px;" src="/images/frontpage/boxheader-status.webp" alt="status" draggable="false" id="status"> </a>
 
@@ -665,7 +755,7 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <!--       lastfm img version    -->
 
 
-            <div class="boxed4" style="background: url(/images/checkersmall3.jpg); background-size: 10%;animation: animatedBackground 1000s linear infinite; padding-top: 0px;padding-bottom: 0px;background-color: 3b0b00; margin-top: 0px;">
+            <div class="boxed4" style="background: url(/images/checkersmall3.jpg); background-size: 10%;animation: animatedBackground 1000s linear infinite; padding-top: 0px;padding-bottom: 0px;background-color: 3b0b00; margin-top: 10px;">
 
                 <!--     boxheader       -->
 
@@ -682,7 +772,8 @@ background-image:  repeating-radial-gradient( circle at 0 0, transparent 0, #001
             <div class="boxed4" style="background: url(/images/checker.png); background-size: 70%;animation: animatedBackground 1000s linear infinite; ">
                 <a href="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" target="_blank"><img class="boxheader image-hover-highlight" style="margin-bottom: 0px; margin-top: -55px;" src="/images/frontpage/boxheader-chat.webp" alt="chatbox" draggable="false" id="chatbox"> </a>
 
-                <iframe src="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" width="100%" height="350" allowtransparency="yes" allow="autoplay" frameborder="0" marginheight="0" marginwidth="0" scrolling="auto" style="border-radius: 15px;margin-top: 0px;" title="Chatbox"></iframe>
+                <iframe src="https://www3.cbox.ws/box/?boxid=3543718&boxtag=iLeb5s" width="100%" height="400" allowtransparency="yes" allow="autoplay" frameborder="0" scrolling="auto" style="border-radius: 15px;margin-top: 0px;width: 100%;
+  min-width: 100%;" title="Chatbox" ></iframe>
             </div>
 
 
