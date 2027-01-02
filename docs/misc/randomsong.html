@@ -16,6 +16,20 @@
     <link rel="icon" href="/images/favicon.svg">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Prompt">
 
+    
+    
+            <style>
+        
+/*    mobile styling    */
+    @media only screen and (max-width: 870px) {
+
+        #player {
+            width: 100%;
+            height: 240px;
+        }
+        }
+    </style>
+    
     <script>
         // This code loads the IFrame Player API code asynchronously.
         var tag = document.createElement('script');
@@ -29,8 +43,8 @@
         // load the playlist
         function onYouTubeIframeAPIReady() {
             player = new YT.Player('player', {
-                height: '390',
-                width: '75%',
+    height: '480',
+    width: '854',
                 events: {
                     'onReady': onPlayerReady
                 },
@@ -141,7 +155,7 @@
 
         <div class="boxed">
             <h1>Random Song</h1>
-            <div id="player" style="border-radius: 15px; outline: 4px solid #00243B;overflow:hidden;max-width: 100%;"></div><br>
+            <div id="player" style="border-radius: 15px; outline: 4px solid #00243B;overflow:hidden;max-width: 100%;min-height: 25%;"></div><br>
 
 
         <input type="button" id="button2" value="New Song" onclick="onPlayerReady(event);" />    <br>• <a href="/misc/randomvgm">Random VGM</a> • Random Song • <a href="/misc/randomvideo">Random Video</a> •
